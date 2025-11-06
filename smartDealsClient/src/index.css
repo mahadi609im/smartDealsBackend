@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: 'light';
+  default: true;
+  --color-primary: #632ee3;
+  --color-secondary: teal;
+}
+
+.cont {
+  @apply container mx-auto px-[3%] md:px-0;
+}
